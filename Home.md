@@ -5,3 +5,8 @@
 外部連結
 
 [雷晨的Facebook專頁](https://www.facebook.com/rita.lei.9216)
+
+![](https://live.staticflickr.com/65535/49976609952_77f95b82b2_o_d.png)
+![](https://live.staticflickr.com/65535/49976614992_56aeea6890_o_d.jpg)
+![](https://live.staticflickr.com/65535/49976352491_6efc7a7b3e_o_d.jpg)
+![](https://live.staticflickr.com/65535/49976352891_309e6027a0_o_d.jpg)
